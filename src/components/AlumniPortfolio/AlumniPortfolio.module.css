@@ -1,0 +1,227 @@
+.portfolio {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.backButton {
+  background: none;
+  border: none;
+  color: #667eea;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 24px;
+  padding: 8px 16px;
+  border-radius: 8px;
+  transition: all 0.2s;
+}
+
+.backButton:hover {
+  background: #2a2f45;
+}
+
+.portfolioHeader {
+  background: #1a1f33;
+  border-radius: 12px;
+  padding: 32px;
+  margin-bottom: 24px;
+  display: flex;
+  gap: 24px;
+  border: 1px solid #2a2f45;
+}
+
+.avatar {
+  width: 100px;
+  height: 100px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 36px;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.headerInfo {
+  flex: 1;
+}
+
+.headerInfo h1 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 8px;
+}
+
+.company {
+  color: #10b981;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.stats {
+  display: flex;
+  gap: 32px;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.statLabel {
+  color: #a0a8c0;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.statValue {
+  font-size: 24px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.portfolioContent {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+}
+
+.section {
+  background: #1a1f33;
+  border-radius: 12px;
+  padding: 24px;
+  border: 1px solid #2a2f45;
+}
+
+.section h2 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 20px;
+}
+
+.commitList {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.commitItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #2a2f45;
+}
+
+.commitItem:last-child {
+  border-bottom: none;
+}
+
+.commitTask {
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.commitTime {
+  color: #a0a8c0;
+  font-size: 14px;
+}
+
+.badgeList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.badge {
+  padding: 8px 16px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.achievements {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.achievement {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.achievement i {
+  font-size: 24px;
+  color: #f59e0b;
+}
+
+.achievement h4 {
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.achievement p {
+  color: #a0a8c0;
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  .portfolioHeader {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 24px;
+  }
+  
+  .stats {
+    justify-content: center;
+  }
+  
+  .headerInfo h1 {
+    font-size: 24px;
+  }
+  
+  .portfolioContent {
+    grid-template-columns: 1fr;
+  }
+  
+  .avatar {
+    width: 80px;
+    height: 80px;
+    font-size: 28px;
+  }
+  
+  .statValue {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .stats {
+    flex-direction: column;
+    gap: 16px;
+  }
+  
+  .commitItem {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+}

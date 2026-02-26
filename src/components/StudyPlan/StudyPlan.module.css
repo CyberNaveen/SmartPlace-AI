@@ -1,0 +1,96 @@
+.emptyState {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 500px;
+  text-align: center;
+  padding: 40px;
+  background: #1a1f33;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  border: 1px solid #2a2f45;
+}
+
+.emptyIcon {
+  font-size: 80px;
+  color: #4a4f6e;
+  margin-bottom: 24px;
+}
+
+.emptyIcon i {
+  font-size: 80px;
+}
+
+.emptyState h2 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 12px;
+}
+
+.emptyState p {
+  color: #a0a8c0;
+  font-size: 16px;
+  margin-bottom: 24px;
+  max-width: 400px;
+}
+
+.createButton {
+  padding: 12px 24px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: opacity 0.2s;
+}
+
+.createButton:hover {
+  opacity: 0.9;
+}
+
+.studyPlan {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.title {
+  font-size: 28px;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 24px;
+}
+
+.plansGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
+}
+
+@media (max-width: 768px) {
+  .emptyState {
+    min-height: 400px;
+    padding: 24px;
+  }
+  
+  .emptyIcon {
+    font-size: 60px;
+  }
+  
+  .emptyIcon i {
+    font-size: 60px;
+  }
+  
+  .emptyState h2 {
+    font-size: 20px;
+  }
+  
+  .title {
+    font-size: 24px;
+  }
+}

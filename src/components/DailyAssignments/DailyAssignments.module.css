@@ -1,0 +1,220 @@
+.assignments {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.title {
+  font-size: 28px;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 24px;
+}
+
+.assignmentsList {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+  margin-bottom: 32px;
+}
+
+.assignmentCard {
+  background: #1a1f33;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  transition: all 0.2s;
+  border: 2px solid transparent;
+}
+
+.assignmentCard:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+  border-color: #667eea;
+}
+
+.assignmentCard.selected {
+  border-color: #667eea;
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+}
+
+.assignmentHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.assignmentHeader h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #ffffff;
+  flex: 1;
+  margin-right: 12px;
+}
+
+.difficultyBadge {
+  padding: 4px 12px;
+  border-radius: 20px;
+  color: white;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.assignmentDescription {
+  color: #a0a8c0;
+  font-size: 14px;
+  line-height: 1.5;
+  margin-bottom: 16px;
+}
+
+.assignmentPoints {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #f59e0b;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.workspace {
+  background: #1a1f33;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  border: 1px solid #2a2f45;
+}
+
+.workspace h2 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 8px;
+}
+
+.workspaceHint {
+  color: #a0a8c0;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.codeEditor {
+  background: #0a0f1f;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  overflow: hidden;
+  border: 1px solid #2a2f45;
+}
+
+.codeTextarea {
+  width: 100%;
+  height: 300px;
+  padding: 16px;
+  background: #0a0f1f;
+  color: #d4d4d4;
+  font-family: 'Courier New', monospace;
+  font-size: 14px;
+  line-height: 1.5;
+  border: none;
+  resize: vertical;
+  outline: none;
+}
+
+.commitSection {
+  display: flex;
+  gap: 12px;
+}
+
+.commitInput {
+  flex: 1;
+  padding: 12px 16px;
+  background: #2a2f45;
+  border: 1px solid #3a4055;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #ffffff;
+  transition: all 0.2s;
+}
+
+.commitInput:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.2);
+}
+
+.commitInput::placeholder {
+  color: #6b7280;
+}
+
+.commitButton {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 24px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.commitButton:hover {
+  opacity: 0.9;
+}
+
+.successMessage {
+  margin-top: 16px;
+  padding: 12px 16px;
+  background: #1a2f2a;
+  color: #10b981;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  animation: slideDown 0.3s;
+  border: 1px solid #10b981;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .title {
+    font-size: 24px;
+  }
+  
+  .assignmentsList {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  
+  .workspace {
+    padding: 20px;
+  }
+  
+  .commitSection {
+    flex-direction: column;
+  }
+  
+  .commitButton {
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .codeTextarea {
+    height: 250px;
+  }
+}
